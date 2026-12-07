@@ -9,5 +9,3 @@ description: Durable knowledge for the AI chat auto-continue userscript.
 - [Architecture](architecture.md) - observer, matching, cooldown, menu.
 - [Commands](commands.md) - checks you can run.
 - [Decisions](decisions.md) - design choices seen in the code.
-
-Shared workspace guidance lives in C:/ws/okf/index.md.
