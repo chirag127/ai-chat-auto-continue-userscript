@@ -31,10 +31,27 @@ Open the Tampermonkey menu on any supported site → click **Auto-continue: ON (
 - **Runs forever.** No stop condition beyond "no Continue button visible." If a site ever shows a permanent Continue button that isn't a truncation prompt, disable per-site via the menu.
 - **Cooldown is global.** The 3 s cooldown applies across the whole tab, not per-conversation.
 
+## Run and test
+
+There is no build step and no package manifest. The script is a single file.
+
+- Syntax check: `node --check ai-chat-auto-continue.user.js` (prints nothing on success).
+- Manual test: install it, open a supported site, and trigger a long response.
+
+## Configuration
+
+Constants at the top of the script: `CLICK_DELAY_MS` (500), `COOLDOWN_MS` (3000), `CONTINUE_TEXT` (button label regex).
+
+## Project layout
+
+- `ai-chat-auto-continue.user.js` - the userscript.
+- `okf/` - knowledge bundle (architecture, commands, decisions).
+- `LICENSE` - MIT.
+
 ## License
 
 MIT.
 
-## Install
+## Install badge
 
 [![Install](https://img.shields.io/badge/install-userscript-blue)](https://raw.githubusercontent.com/chirag127/ai-chat-auto-continue-userscript/main/ai-chat-auto-continue.user.js)
