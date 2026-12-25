@@ -3,6 +3,8 @@ type: Reference
 description: Commands for checking the userscript.
 tags: [commands, checks]
 generated: {by: claude-code, at: 2026-12-07}
+reviewed: {by: chirag127, at: 2026-12-25}
+status: current
 ---
 
 # Commands
