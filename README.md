@@ -52,6 +52,10 @@ Constants at the top of the script: `CLICK_DELAY_MS` (500), `COOLDOWN_MS` (3000)
 
 MIT.
 
+## Review history
+
+- 2026-12-25 — Reviewed `ai-chat-auto-continue.user.js`, `LICENSE`, `okf/*`, `README.md`, `AGENTS.md` (issue chirag127/ai-chat-auto-continue-userscript#2). All current; no changes required.
+
 ## Install badge
 
 [![Install](https://img.shields.io/badge/install-userscript-blue)](https://raw.githubusercontent.com/chirag127/ai-chat-auto-continue-userscript/main/ai-chat-auto-continue.user.js)

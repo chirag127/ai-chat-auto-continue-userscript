@@ -3,6 +3,8 @@ type: Reference
 description: Design decisions evident in the userscript code.
 tags: [decisions]
 generated: {by: claude-code, at: 2026-12-07}
+reviewed: {by: chirag127, at: 2026-12-25}
+status: current
 ---
 
 # Decisions

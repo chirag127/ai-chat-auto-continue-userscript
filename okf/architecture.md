@@ -3,6 +3,8 @@ type: Architecture
 description: How the userscript finds and clicks the Continue button.
 tags: [userscript, architecture]
 generated: {by: claude-code, at: 2026-12-07}
+reviewed: {by: chirag127, at: 2026-12-25}
+status: current
 ---
 
 # Architecture

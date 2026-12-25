@@ -46,3 +46,7 @@ There is no `package.json`, build step, test suite or CI in this repo.
 
 Durable notes live in `okf/index.md` (OKF v0.3): architecture, commands and
 design decisions.
+
+## Review history
+
+- 2026-12-25 — Reviewed all files flagged in issue chirag127/ai-chat-auto-continue-userscript#2 (`ai-chat-auto-continue.user.js`, `LICENSE`, `okf/*`, `README.md`, `AGENTS.md`). All files current; no changes required. Review markers added to each okf file.
